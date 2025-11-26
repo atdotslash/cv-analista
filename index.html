@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Analista Técnico y de Sistemas</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c; /* Color acento similar al de Ibarra SA */
+            --text-color: #333;
+            --bg-color: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--white);
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        /* Header */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            font-size: 0.9em;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Layout */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .left-column {
+            flex: 1;
+            padding: 40px;
+            min-width: 300px;
+        }
+
+        .right-column {
+            flex: 0 0 300px;
+            background-color: #f9f9f9;
+            padding: 40px;
+            border-left: 1px solid #eee;
+        }
+
+        /* Sections */
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            margin-bottom: 5px;
+            color: #444;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .job-date {
+            color: #777;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Skills Tags */
+        .skill-tag {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            margin: 0 5px 5px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #aaa;
+            font-size: 0.8em;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            .right-column {
+                border-left: none;
+                border-top: 1px solid #eee;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>[TU NOMBRE COMPLETO]</h1> 
+            <p>Analista Técnico & Desarrollador de Soluciones</p>
+            <div class="contact-info">
+                <span>📍 Zárate, Buenos Aires</span>
+                <span>📧 [TU EMAIL]</span>
+                <span>📱 [TU TELÉFONO]</span>
+                <span>🎂 46 años</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="left-column">
+                <section>
+                    <h2>Perfil Profesional</h2>
+                    <p>
+                        Profesional con sólida capacidad analítica y técnica, residente en Zárate. Especializado en la resolución de problemas complejos mediante tecnología y lógica de sistemas. Cuento con experiencia práctica en gestión de proyectos técnicos, automatización y manejo avanzado de herramientas informáticas. Busco aplicar mi perfil resolutivo y organizado en la gestión de mantenimiento y optimización de procesos.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Experiencia Relevante y Proyectos</h2>
+                    
+                    <div class="experience-item">
+                        <div class="job-title">Desarrollo de Sistemas de Automatización y Robótica</div>
+                        <span class="job-date">Actualidad</span>
+                        <p>Diseño y ejecución de proyectos técnicos avanzados que demuestran capacidad de gestión, lógica y mantenimiento de sistemas complejos:</p>
+                        <ul>
+                            <li><strong>Gestión de Hardware y Mantenimiento:</strong> Construcción y programación de brazos robóticos (SCARA) y robots móviles. Experiencia directa con componentes electromecánicos, sensores y microcontroladores (ESP32).</li>
+                            <li><strong>Análisis de Datos y Visión Artificial:</strong> Desarrollo de soluciones de software para detección de objetos y toma de decisiones automatizada.</li>
+                            <li><strong>Desarrollo de Aplicaciones Móviles:</strong> Creación de interfaces de control para monitoreo remoto de equipos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="job-title">Proyectos de Colaboración Técnica (Educativo/Social)</div>
+                        <span class="job-date">2025</span>
+                        <ul>
+                            <li>Coordinación de redes de servicios técnicos (Impresión 3D) entre instituciones, gestionando recursos y logística de operación.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Educación y Formación</h2>
+                    <ul>
+                        <li><strong>Autodidacta / Formación Continua:</strong> Programación (Python, JavaScript), Redes (TCP/IP, Modelo OSI), Sistemas Operativos.</li>
+                        <li><strong>Matemáticas Avanzadas:</strong> Cálculo y lógica aplicada a la resolución de problemas.</li>
+                        </ul>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section>
+                    <h2>Habilidades Clave</h2>
+                    <p><strong>Técnicas:</strong></p>
+                    <div>
+                        <span class="skill-tag">Gestión de Sistemas</span>
+                        <span class="skill-tag">Excel Avanzado</span>
+                        <span class="skill-tag">Diagnóstico Técnico</span>
+                        <span class="skill-tag">Electrónica/Hardware</span>
+                        <span class="skill-tag">Automatización</span>
+                    </div>
+
+                    <p><strong>Blandas:</strong></p>
+                    <ul>
+                        <li>Perfil Resolutivo y Organizado</li>
+                        <li>Pensamiento Analítico</li>
+                        <li>Trabajo en Equipo</li>
+                        <li>Adaptabilidad Técnica</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Idiomas</h2>
+                    <ul>
+                        <li>Español (Nativo)</li>
+                        <li>Inglés (Técnico)</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Disponibilidad</h2>
+                    <p>Full Time</p>
+                    <p>Residencia en Zárate (Inmediata)</p>
+                </section>
+            </div>
+        </div>
+
+        <footer>
+            <p>CV diseñado para aplicar a vacantes en Transporte Ibarra S.A.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
